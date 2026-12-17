@@ -1,0 +1,9 @@
+Asset ID,Assigned holder,Department,Device model,Hardware serial number,Nominal capacity,Issue date,Return due / recorded date,Status as of 2026-12-03
+NX-USB-001,Adam Khalil,IT Support,Kingston DataTraveler 3.0,SIM-KDT-001,32 GB,2026-02-09,,Assigned
+NX-USB-002,Maya Haddad,Procurement,SanDisk Ultra,SIM-SDU-002,32 GB,2026-03-15,2026-10-12,Returned
+NX-USB-003,Nabil Qasem,Procurement support (contractor),Kingston DataTraveler 3.0,E0D55EA574C4E4B1991DF634,64 GB,2026-09-07,2026-11-30,Return overdue
+NX-USB-004,IT Department,IT Support,Samsung BAR Plus,SIM-SBP-004,64 GB,2026-01-12,,Available
+NX-USB-005,Finance Department,Finance,SanDisk Ultra,SIM-SDU-005,32 GB,2026-04-20,,Assigned
+NX-USB-006,Lara Khatib,HR,Kingston DataTraveler 3.0,SIM-KDT-006,32 GB,2026-05-17,,Assigned
+NX-USB-007,Ahmed Saleh,Security,SanDisk Ultra,SIM-SDU-007,64 GB,2026-06-01,,Assigned
+NX-USB-008,Rami Awad,Finance,Kingston DataTraveler 3.0,SIM-KDT-008,64 GB,2026-07-05,2026-09-01,Returned

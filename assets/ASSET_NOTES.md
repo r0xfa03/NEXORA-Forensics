@@ -1,0 +1,3 @@
+- finance-reference.webp: supplied fictional NEXORA finance office reference collage, displayed as the landing page setting.
+- portraits/: approved generated fictional character portraits, based on the project reference images.
+- ambient.mp3: original synthetic instrumental ambience made from an original sequence of soft minor-chord pads and sparse bell-like tones for this project. No third-party music or sound samples.
