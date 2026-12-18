@@ -53,6 +53,23 @@ The investigation covers:
 | Audacity | Audio evidence analysis |
 | Excel | Access logs and inventory analysis |
 
+## Lab Environment & Methodology
+
+The investigation was developed using a controlled
+virtual laboratory environment.
+
+- Configured a Windows 10 virtual machine using VirtualBox.
+- Created a simulated corporate workstation.
+- Configured Windows security auditing policies.
+- Simulated a fictional insider threat incident.
+- Collected Windows forensic artifacts.
+- Preserved original evidence and created working copies.
+- Verified evidence integrity using SHA-256.
+- Developed synthetic supporting documents,
+  CCTV images, and audio evidence.
+- Integrated the evidence into an interactive
+  investigation platform.
+
 ## Learning Objectives
 
 - Apply digital forensic investigation techniques.
